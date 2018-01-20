@@ -2,9 +2,15 @@
 
 ## 过程流设计
 
+### 对应用例: 获取需求详细信息
+
 ![process](images/detailed_design/process_flow_get_detail_requirement.png)
 
+### 对应用例: 更新个人项目经历
+
 ![process](images/detailed_design/process_flow_update_experience.png)
+
+### 对应用例: 添加个人项目经历
 
 ![process](images/detailed_design/process_flow_add_experience.png)
 
